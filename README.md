@@ -1,5 +1,7 @@
 # skill-version-pair
 
+[![CI](https://github.com/Dodai0419/skill-version-pair/actions/workflows/ci.yml/badge.svg)](https://github.com/Dodai0419/skill-version-pair/actions/workflows/ci.yml)
+
 **Check or synchronize both Claude plugin version fields with package.json while preserving manifest formatting.**
 
 ![Actual offline demo output](output.svg)
