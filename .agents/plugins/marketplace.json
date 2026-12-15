@@ -1,0 +1,13 @@
+{
+  "name": "skill-version-pair",
+  "plugins": [
+    {
+      "name": "skill-version-pair",
+      "category": "Coding",
+      "source": {
+        "source": "local",
+        "path": "./"
+      }
+    }
+  ]
+}

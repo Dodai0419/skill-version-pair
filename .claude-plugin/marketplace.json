@@ -1,0 +1,13 @@
+{
+  "name": "skill-version-pair",
+  "owner": {
+    "name": "Dodai0419"
+  },
+  "plugins": [
+    {
+      "name": "skill-version-pair",
+      "source": "./",
+      "description": "Check or synchronize both Claude plugin version fields with package.json while preserving manifest formatting."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "skill-version-pair",
+  "description": "Check or synchronize both Claude plugin version fields with package.json while preserving manifest formatting.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Dodai0419"
+  }
+}

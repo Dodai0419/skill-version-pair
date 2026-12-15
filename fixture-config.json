@@ -1,0 +1,7 @@
+{
+  "name": "skill-version-pair",
+  "repo": "mattpocock/skills",
+  "commit": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
+  "sourcefile": "sync-plugin-version.mjs",
+  "tool": "versions.mjs"
+}
